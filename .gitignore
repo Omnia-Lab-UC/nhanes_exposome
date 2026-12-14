@@ -1,0 +1,34 @@
+# Data and outputs: never committed, in any project directory
+data/
+results/
+*.xpt
+*.XPT
+
+# Credentials files
+.env
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+*~
+
+# The shared reference tables stay tracked. Keep this line last.
+!reference/*.csv

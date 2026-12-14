@@ -1,0 +1,473 @@
+variable,status,counterpart,description_1999_2002,cdc_table_1999_2002,n_with_dsst_1999_2002,description_2011_2014,cdc_table_2011_2014,n_with_dsst_2011_2014
+HRDHG,1999-2002 only,,Total Hair Mercury as ug mercury/gram hair (ppm): MDL is Detection Limit (See Documentation for  Definitions),LAB22,0.0,,,
+HRXHG,1999-2002 only,,Total Hair Mercury as ug mercury/gram hair (ppm): MQL is Detection Limit (See Documentation for Definitions),LAB22,0.0,,,
+LBD199,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB199 (ng/g),L28POC_B,429.0,,,
+LBDBHC,1999-2002 only: in 2011-2014 measured in pooled samples only,,Beta-hexachloro-cyclohexane (ng/g),LAB28POC,379.0,,,
+LBDBHCLA,1999-2002 only: lipid-adjusted copy of another column,,Beta-hexachlorocyclohexane Lipid Adjusted,LAB28POC,379.0,,,
+LBDHCY,1999-2002 only,,Homocysteine(umol/L),L06_B,1359.0,,,
+LBX028,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB28 (ng/g),LAB28POC,362.0,,,
+LBX028LA,1999-2002 only: lipid-adjusted copy of another column,,PCB28 Lipid Adj (ng/g),LAB28POC,362.0,,,
+LBX052,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB52 (ng/g),"L28POC_B, LAB28POC",759.0,,,
+LBX052LA,1999-2002 only: lipid-adjusted copy of another column,,PCB52 Lipid Adj (ng/g) | PCB52 Lipid Adjusted,"L28POC_B, LAB28POC",759.0,,,
+LBX066,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB66 (ng/g),"L28POC_B, LAB28POC",806.0,,,
+LBX066LA,1999-2002 only: lipid-adjusted copy of another column,,PCB66 Lipid Adjusted,"L28POC_B, LAB28POC",806.0,,,
+LBX074,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB74 (ng/g),"L28POC_B, LAB28POC",811.0,,,
+LBX074LA,1999-2002 only: lipid-adjusted copy of another column,,PCB74 Lipid Adjusted,"L28POC_B, LAB28POC",811.0,,,
+LBX087,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB87 (ng/g),L28POC_B,436.0,,,
+LBX087LA,1999-2002 only: lipid-adjusted copy of another column,,PCB87 Lipid Adjusted,L28POC_B,436.0,,,
+LBX099,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB99 (ng/g),"L28POC_B, LAB28POC",797.0,,,
+LBX099LA,1999-2002 only: lipid-adjusted copy of another column,,PCB99 Lipid Adjusted,"L28POC_B, LAB28POC",797.0,,,
+LBX101,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB101 (ng/g),"L28POC_B, LAB28POC",815.0,,,
+LBX101LA,1999-2002 only: lipid-adjusted copy of another column,,PCB101 Lipid Adjusted,"L28POC_B, LAB28POC",815.0,,,
+LBX105,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB105 (ng/g),"L28POC_B, LAB28POC",809.0,,,
+LBX105LA,1999-2002 only: lipid-adjusted copy of another column,,PCB105 Lipid Adjusted,"L28POC_B, LAB28POC",809.0,,,
+LBX10AL,2011-2014 only,,,,,Decanaldehyde (ng/mL),"ALDS_H, ALD_H",411.0
+LBX110,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB110 (ng/g),L28POC_B,436.0,,,
+LBX110LA,1999-2002 only: lipid-adjusted copy of another column,,PCB110 Lipid Adjusted,L28POC_B,436.0,,,
+LBX118,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB118 (ng/g),"L28POC_B, LAB28POC",812.0,,,
+LBX118LA,1999-2002 only: lipid-adjusted copy of another column,,PCB118 Lipid Adjusted,"L28POC_B, LAB28POC",812.0,,,
+LBX128,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB128 (ng/g),"L28POC_B, LAB28POC",814.0,,,
+LBX128LA,1999-2002 only: lipid-adjusted copy of another column,,PCB128 Lipid Adjusted,"L28POC_B, LAB28POC",814.0,,,
+LBX138,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB138 (ng/g),"L28POC_B, LAB28POC",812.0,,,
+LBX138LA,1999-2002 only: lipid-adjusted copy of another column,,PCB138 Lipid Adjusted,"L28POC_B, LAB28POC",812.0,,,
+LBX146,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB146 (ng/g),"L28POC_B, LAB28POC",807.0,,,
+LBX146LA,1999-2002 only: lipid-adjusted copy of another column,,PCB146 Lipid Adjusted,"L28POC_B, LAB28POC",807.0,,,
+LBX149,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB149 (ng/g),L28POC_B,437.0,,,
+LBX149LA,1999-2002 only: lipid-adjusted copy of another column,,PCB149 Lipid Adjusted,L28POC_B,437.0,,,
+LBX151,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB151 (ng/g),L28POC_B,437.0,,,
+LBX151LA,1999-2002 only: lipid-adjusted copy of another column,,PCB151 Lipid Adjusted,L28POC_B,437.0,,,
+LBX153,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB153 (ng/g),"L28POC_B, LAB28POC",814.0,,,
+LBX153LA,1999-2002 only: lipid-adjusted copy of another column,,PCB153 Lipid Adjusted,"L28POC_B, LAB28POC",814.0,,,
+LBX156,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB156 (ng/g),"L28POC_B, LAB28POC",803.0,,,
+LBX156LA,1999-2002 only: lipid-adjusted copy of another column,,PCB156 Lipid Adjusted,"L28POC_B, LAB28POC",803.0,,,
+LBX157,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB157 (ng/g),"L28POC_B, LAB28POC",803.0,,,
+LBX157LA,1999-2002 only: lipid-adjusted copy of another column,,PCB157 Lipid Adjusted,"L28POC_B, LAB28POC",803.0,,,
+LBX167,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB167 (ng/g),"L28POC_B, LAB28POC",802.0,,,
+LBX167LA,1999-2002 only: lipid-adjusted copy of another column,,PCB167 Lipid Adjusted,"L28POC_B, LAB28POC",802.0,,,
+LBX170,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB170 (ng/g),"L28POC_B, LAB28POC",774.0,,,
+LBX170LA,1999-2002 only: lipid-adjusted copy of another column,,PCB170 Lipid Adjusted,"L28POC_B, LAB28POC",774.0,,,
+LBX172,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB172 (ng/g),"L28POC_B, LAB28POC",791.0,,,
+LBX172LA,1999-2002 only: lipid-adjusted copy of another column,,PCB172 Lipid Adjusted,"L28POC_B, LAB28POC",791.0,,,
+LBX177,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB177 (ng/g),"L28POC_B, LAB28POC",789.0,,,
+LBX177LA,1999-2002 only: lipid-adjusted copy of another column,,PCB177 Lipid Adjusted,"L28POC_B, LAB28POC",789.0,,,
+LBX178,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB178 (ng/g),"L28POC_B, LAB28POC",808.0,,,
+LBX178LA,1999-2002 only: lipid-adjusted copy of another column,,PCB178 Lipid Adjusted,"L28POC_B, LAB28POC",808.0,,,
+LBX180,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB180 (ng/g),"L28POC_B, LAB28POC",810.0,,,
+LBX180LA,1999-2002 only: lipid-adjusted copy of another column,,PCB180 Lipid Adjusted,"L28POC_B, LAB28POC",810.0,,,
+LBX183,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB183 (ng/g),"L28POC_B, LAB28POC",812.0,,,
+LBX183LA,1999-2002 only: lipid-adjusted copy of another column,,PCB183 Lipid Adjusted,"L28POC_B, LAB28POC",812.0,,,
+LBX187,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB187 (ng/g),"L28POC_B, LAB28POC",815.0,,,
+LBX187LA,1999-2002 only: lipid-adjusted copy of another column,,PCB187 Lipid Adjusted,"L28POC_B, LAB28POC",815.0,,,
+LBX189,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB189 (ng/g),L28POC_B,436.0,,,
+LBX189LA,1999-2002 only: lipid-adjusted copy of another column,,PCB189 Lipid Adjusted,L28POC_B,436.0,,,
+LBX194,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB194 (ng/g),L28POC_B,434.0,,,
+LBX194LA,1999-2002 only: lipid-adjusted copy of another column,,PCB194 Lipid Adjusted,L28POC_B,434.0,,,
+LBX195,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB195 (ng/g),L28POC_B,427.0,,,
+LBX195LA,1999-2002 only: lipid-adjusted copy of another column,,PCB195 Lipid Adjusted,L28POC_B,427.0,,,
+LBX196,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB196 (ng/g),L28POC_B,434.0,,,
+LBX196LA,1999-2002 only: lipid-adjusted copy of another column,,PCB196 Lipid Adjusted,L28POC_B,434.0,,,
+LBX199LA,1999-2002 only: lipid-adjusted copy of another column,,PCB199 Lipid Adjusted,L28POC_B,429.0,,,
+LBX206,1999-2002 only: in 2011-2014 measured in pooled samples only,,PCB206 (ng/g),L28POC_B,417.0,,,
+LBX206LA,1999-2002 only: lipid-adjusted copy of another column,,PCB206 Lipid Adjusted,L28POC_B,417.0,,,
+LBX2DF,2011-2014 only,,,,,"Blood 2,5-Dimethylfuran (ng/mL)","VOCWBS_H, VOCWB_G, VOCWB_H",1414.0
+LBX3AL,2011-2014 only,,,,,Propanaldehyde (ng/mL),"ALDS_H, ALD_H",484.0
+LBX4AL,2011-2014 only,,,,,Butyraldehyde (ng/mL),"ALDS_H, ALD_H",502.0
+LBX4CE,2011-2014 only,,,,,"Blood 1,1,1,2-Tetrachloroethane (ng/mL)","VOCWBS_H, VOCWB_G, VOCWB_H",1383.0
+LBX5AL,2011-2014 only,,,,,Pentanaldehyde (ng/mL),"ALDS_H, ALD_H",507.0
+LBX6AL,2011-2014 only,,,,,Hexanaldehyde (ng/mL),"ALDS_H, ALD_H",443.0
+LBX7AL,2011-2014 only,,,,,Heptanaldehyde (ng/mL),"ALDS_H, ALD_H",430.0
+LBX8AL,2011-2014 only,,,,,Octanaldehyde (ng/mL),"ALDS_H, ALD_H",416.0
+LBX9AL,2011-2014 only,,,,,,"ALDS_H, ALD_H",437.0
+LBXACR,2011-2014 only,,,,,Acrylamide (pmol/g Hb),"AMDGDS_H, AMDGYD_H",567.0
+LBXALD,1999-2002 only: in 2011-2014 measured in pooled samples only,,Aldrin,L28POC_B,426.0,,,
+LBXALDLA,1999-2002 only: lipid-adjusted copy of another column,,Aldrin Lipid Adjusted,L28POC_B,426.0,,,
+LBXB12,same name in both periods,,"Vitamin B12, serum (pg/mL)","L06_B, LAB06",2566.0,Vitamin B12( pg/mL),VITB12_G,1309.0
+LBXBCD,same name in both periods,,Cadmium (ug/L),"L06_B, LAB06",2607.0,Blood cadmium (ug/L),"PBCD_H, PbCd_G",2134.0
+LBXBGE,2011-2014 only,,,,,"Mercury, ethyl (ug/L)","IHGEM_H, IHgEM_G",2128.0
+LBXBGM,2011-2014 only,,,,,"Mercury, methyl (ug/L)","IHGEM_H, IHgEM_G",2128.0
+LBXBHC,1999-2002 only: in 2011-2014 measured in pooled samples only,,Beta-hexachloro-cyclohexane (ng/g),L28POC_B,428.0,,,
+LBXBHCLA,1999-2002 only: lipid-adjusted copy of another column,,Beta-hexachlorocyclohexane Lipid Adjusted,L28POC_B,428.0,,,
+LBXBMN,2011-2014 only,,,,,Blood manganese (ug/L),"PBCD_H, PbCd_G",2134.0
+LBXBPB,same name in both periods,,Lead (ug/dL),"L06_B, LAB06",2607.0,Blood lead (ug/dL),"PBCD_H, PbCd_G",2134.0
+LBXBSE,renamed: same analyte under another name in 1999-2002,LBXSEL,,,,Blood selenium(ug/L),"PBCD_H, PbCd_G",2134.0
+LBXBZAL,2011-2014 only,,,,,Benzaldehyde (ng/mL),"ALDS_H, ALD_H",426.0
+LBXCOT,same name in both periods,,Cotinine (ng/mL),"L06_B, LAB06",2523.0,"Cotinine (ng/mL) | Cotinine, Serum (ng/mL)","COTNAL_G, COT_H",2854.0
+LBXCRAL,2011-2014 only,,,,,Crotonaldehyde (ng/mL),"ALDS_H, ALD_H",491.0
+LBXD01,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,7,8-Pentachlorodibenzo-p-dioxin (pncdd) (fg/g)","L28POC_B, LAB28POC",738.0,,,
+LBXD01LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,7,8-Pentachlorodibenzo-p-dioxin (pncdd) Lipid Adjusted","L28POC_B, LAB28POC",738.0,,,
+LBXD02,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,4,7,8-Hexachlorodibenzo-p-dioxin (hxcdd)(fg/g)",L28POC_B,362.0,,,
+LBXD02LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,4,7,8-Hexachlorodibenzo-p-dioxin (hxcdd) Lipid Adjusted",L28POC_B,362.0,,,
+LBXD03,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,6,7,8-Hexachlorodibenzo-p-dioxin (hxcdd)(fg/g)","L28POC_B, LAB28POC",734.0,,,
+LBXD03LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,6,7,8-Hexachlorodibenzo-p-dioxin (hxcdd) Lipid Adjusted","L28POC_B, LAB28POC",734.0,,,
+LBXD04,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,7,8,9-Hexachlorodibenzo-p-dioxin (hxcdd) (fg/g)","L28POC_B, LAB28POC",731.0,,,
+LBXD04LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,7,8,9-Hexachlorodibenzo-p-dioxin (hxcdd) Lipid Adjusted","L28POC_B, LAB28POC",731.0,,,
+LBXD05,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,4,6,7,8-Heptachlororodibenzo-p-dioxin (hpcdd) (fg/g)","L28POC_B, LAB28POC",729.0,,,
+LBXD05LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,4,6,7,8-Heptachlororodibenzo-p-dioxin (hpcdd) Lipid Adjusted","L28POC_B, LAB28POC",729.0,,,
+LBXD07,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,4,6,7,8,9-Octachlorodibenzo-p-dioxin (ocdd) (fg/g)","L28POC_B, LAB28POC",714.0,,,
+LBXD07LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,4,6,7,8,9-Octachlorodibenzo-p-dioxin (ocdd) Lipid Adjusted","L28POC_B, LAB28POC",714.0,,,
+LBXDIE,1999-2002 only: in 2011-2014 measured in pooled samples only,,Dieldrin (ng/g),L28POC_B,412.0,,,
+LBXDIELA,1999-2002 only: lipid-adjusted copy of another column,,Dieldrin Lipid Adjusted,L28POC_B,412.0,,,
+LBXEND,1999-2002 only: in 2011-2014 measured in pooled samples only,,Endrin,L28POC_B,412.0,,,
+LBXENDLA,1999-2002 only: lipid-adjusted copy of another column,,Endrin Lipid Adjusted,L28POC_B,412.0,,,
+LBXEOA,2011-2014 only,,,,,Ethylene Oxide (pmol/g Hb),"ETHOXS_H, ETHOX_H",606.0
+LBXEPAH,renamed: same analyte under another name in 1999-2002,SEPAH,,,,2-(N-Ethyl-perfluorooctane sulfonamido) acetic acid,PFC_G,410.0
+LBXEPP,1999-2002 only,,Protoporphyrin (ug/dL RBC) | Protoporphyrin(ug/dL RBC),"L39_B, LAB06",2606.0,,,
+LBXF01,1999-2002 only: in 2011-2014 measured in pooled samples only,,"2,3,7,8,-Tetrachlorodibenzofuran (tcdf)  (fg/g)","L28POC_B, LAB28POC",735.0,,,
+LBXF01LA,1999-2002 only: lipid-adjusted copy of another column,,"2,3,7,8,-Tetrachlorodibenzofuran (tcdf) Lipid Adjusted","L28POC_B, LAB28POC",735.0,,,
+LBXF02,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,7,8-Pentachlorodibenzofuran (pncdf) (fg/g)","L28POC_B, LAB28POC",740.0,,,
+LBXF02LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,7,8-Pentachlorodibenzofuran (pncdf) Lipid Adjusted","L28POC_B, LAB28POC",740.0,,,
+LBXF03,1999-2002 only: in 2011-2014 measured in pooled samples only,,"2,3,4,7,8-Pentachlorodibenzofuran (pncdf) (fg/g)","L28POC_B, LAB28POC",735.0,,,
+LBXF03LA,1999-2002 only: lipid-adjusted copy of another column,,"2,3,4,7,8-Pentachlorodibenzofuran (pncdf) Lipid Adjusted","L28POC_B, LAB28POC",735.0,,,
+LBXF04,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,4,7,8-Hexachlorodibenzofuran (hxcdf) (fg/g)","L28POC_B, LAB28POC",730.0,,,
+LBXF04LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,4,7,8-Hexachlorodibenzofuran (hxcdf) Lipid Adjusted","L28POC_B, LAB28POC",730.0,,,
+LBXF05,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,6,7,8-Hexachlorodibenzofuran (hxcdf) (fg/g)","L28POC_B, LAB28POC",738.0,,,
+LBXF05LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,6,7,8-Hexachlorodibenzofuran (hxcdf) Lipid Adjusted","L28POC_B, LAB28POC",738.0,,,
+LBXF06,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,7,8,9-Hexachlorodibenzofuran (hxcdf) (fg/g)","L28POC_B, LAB28POC",730.0,,,
+LBXF06LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,7,8,9-Hexachlorodibenzofuran (hxcdf) Lipid Adjusted","L28POC_B, LAB28POC",730.0,,,
+LBXF07,1999-2002 only: in 2011-2014 measured in pooled samples only,,"2,3,4,6,7,8,-Hexchlorodibenzofuran (hxcdf) (fg/g)","L28POC_B, LAB28POC",734.0,,,
+LBXF07LA,1999-2002 only: lipid-adjusted copy of another column,,"2,3,4,6,7,8,-Hexchlorodibenzofuran (hxcdf) Lipid Adjusted","L28POC_B, LAB28POC",734.0,,,
+LBXF08,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,4,6,7,8-Heptachlorodibenzofuran (hpcdf) (fg/g)","L28POC_B, LAB28POC",684.0,,,
+LBXF08LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,4,6,7,8-Heptachlorodibenzofuran (hpcdf) Lipid Adjusted","L28POC_B, LAB28POC",684.0,,,
+LBXF09,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,4,7,8,9-Heptachlorodibenzofuran  (Hpcdf) (fg/g)",L28POC_B,353.0,,,
+LBXF09LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,4,7,8,9-Heptachlorodibenzofuran  (Hpcdf) Lipid Adjusted",L28POC_B,353.0,,,
+LBXF10,1999-2002 only: in 2011-2014 measured in pooled samples only,,"1,2,3,4,6,7,8,9-Octachlorodibenzofuran (ocdf) (fg/g)","L28POC_B, LAB28POC",724.0,,,
+LBXF10LA,1999-2002 only: lipid-adjusted copy of another column,,"1,2,3,4,6,7,8,9-Octachlorodibenzofuran (ocdf) Lipid Adjusted","L28POC_B, LAB28POC",724.0,,,
+LBXFER,1999-2002 only,,Ferritin (ng/mL),"L06_B, LAB06",2569.0,,,
+LBXFOL,1999-2002 only in these files; CDC has it in 2011-2014 under another name (not in file 2),"LBDFOT, LBDFOTSI","Folate, serum (ng/mL)","L06_B, LAB06",2566.0,,,
+LBXFOR,2011-2014 only,,,,,Formaldehyde (nmol/g HB),"FORMAL_H, FORMAS_H",524.0
+LBXGHC,1999-2002 only: in 2011-2014 measured in pooled samples only,,Gamma-hexachloro-cyclohexane (ng/g),"L28POC_B, LAB28POC",765.0,,,
+LBXGHCLA,1999-2002 only: lipid-adjusted copy of another column,,Gamma-hexachlorocyclohexane Lipid Adjusted,"L28POC_B, LAB28POC",765.0,,,
+LBXGLY,2011-2014 only,,,,,Glycideamide (pmol/g Hb),"AMDGDS_H, AMDGYD_H",556.0
+LBXGTC,1999-2002 only,,Gamma tocopherol (ug/dL) | g-tocopherol(ug/dL),"L06VIT_B, LAB06",2363.0,,,
+LBXHCB,1999-2002 only: in 2011-2014 measured in pooled samples only,,Hexachlorobenzene (ng/g),"L28POC_B, LAB28POC",762.0,,,
+LBXHCBLA,1999-2002 only: lipid-adjusted copy of another column,,Hexachlorobenzene Lipid Adjusted,"L28POC_B, LAB28POC",762.0,,,
+LBXHCT,same name in both periods,,Hematocrit (%),"L25_B, LAB25",2607.0,Hematocrit (%),"CBC_G, CBC_H",2908.0
+LBXHCY,1999-2002 only,,Homocysteine(umol/L),LAB06,1238.0,,,
+LBXHPE,1999-2002 only: in 2011-2014 measured in pooled samples only,,Heptachlor Epoxide (ng/g),"L28POC_B, LAB28POC",718.0,,,
+LBXHPELA,1999-2002 only: lipid-adjusted copy of another column,,Heptachlor Epoxide Lipid Adjusted,"L28POC_B, LAB28POC",718.0,,,
+LBXHXC,1999-2002 only: in 2011-2014 measured in pooled samples only,,"3,3',4,4',5,5'-hexachlorobiphenyl (hxcb) (fg/g)","L28POC_B, LAB28POC",733.0,,,
+LBXHXCLA,1999-2002 only: lipid-adjusted copy of another column,,"3,3',4,4',5,5'-hexachlorobiphenyl (hxcb) Lipid Adjusted","L28POC_B, LAB28POC",733.0,,,
+LBXI5AL,2011-2014 only,,,,,Isopentanaldehyde (ng/mL),"ALDS_H, ALD_H",515.0
+LBXIHG,same name in both periods,,"Mercury, Inorganic (ug/L) | Mercury, inorganic (ug/L)","L06_B, LAB06",0.0,"Inorganic mercury, blood (ug/L)","IHGEM_H, IHgEM_G",2128.0
+LBXIRN,1999-2002 only,,"Iron(ug/dL) | Iron, frozen (ug/dL)","L40FE_B, LAB06",2569.0,,,
+LBXMIR,1999-2002 only: in 2011-2014 measured in pooled samples only,,Mirex (ng/g),"L28POC_B, LAB28POC",789.0,,,
+LBXMIRLA,1999-2002 only: lipid-adjusted copy of another column,,Mirex Lipid Adjusted,"L28POC_B, LAB28POC",789.0,,,
+LBXMMA,1999-2002 only in these files; CDC has it in 2011-2014 under another name (not in file 2),LBXMMASI,Methylmalonic acid (umol/L),"L06_B, LAB06",2592.0,,,
+LBXMPAH,renamed: same analyte under another name in 1999-2002,SMPAH,,,,2-(N-Methyl-perfluorooctane sulfonamido) acetic acid | 2-(N-Methyl-perfluorooctane sulfonamido) acetic acid (ug/L),"PFAS_H, PFC_G",925.0
+LBXNM,2011-2014 only,,,,,Blood Nitromethane (pg/mL),VOCMWB_G,485.0
+LBXODT,1999-2002 only: in 2011-2014 measured in pooled samples only,,"o,p'-DDT (ng/g)","L28POC_B, LAB28POC",738.0,,,
+LBXODTLA,1999-2002 only: lipid-adjusted copy of another column,,"o,p'-DDT Lipid Adjusted","L28POC_B, LAB28POC",738.0,,,
+LBXOXY,1999-2002 only: in 2011-2014 measured in pooled samples only,,Oxychlordane (ng/g),"L28POC_B, LAB28POC",726.0,,,
+LBXOXYLA,1999-2002 only: lipid-adjusted copy of another column,,Oxychlordane Lipid Adjusted,"L28POC_B, LAB28POC",726.0,,,
+LBXPCB,1999-2002 only: in 2011-2014 measured in pooled samples only,,"3,3',4,4',5-Pentachlorobiphenyl (pncb) (fg/g)","L28POC_B, LAB28POC",736.0,,,
+LBXPCBLA,1999-2002 only: lipid-adjusted copy of another column,,"3,3',4,4',5-Pentachlorobiphenyl (pncb) Lipid Adjusted","L28POC_B, LAB28POC",736.0,,,
+LBXPCT,1999-2002 only,,Transferrin saturation(%),LAB06,1208.0,,,
+LBXPDE,1999-2002 only: in 2011-2014 measured in pooled samples only,,"p,p'-DDE (ng/g)","L28POC_B, LAB28POC",821.0,,,
+LBXPDELA,1999-2002 only: lipid-adjusted copy of another column,,"p,p'-DDE Lipid Adjusted","L28POC_B, LAB28POC",821.0,,,
+LBXPDT,1999-2002 only: in 2011-2014 measured in pooled samples only,,"p,p'-DDT (ng/g)","L28POC_B, LAB28POC",746.0,,,
+LBXPDTLA,1999-2002 only: lipid-adjusted copy of another column,,"p,p'-DDT Lipid Adjusted","L28POC_B, LAB28POC",746.0,,,
+LBXPFBS,2011-2014 only,,,,,Perfluorobutane sulfonic acid | Perfluorobutane sulfonic acid (ug/L),"PFAS_H, PFC_G",925.0
+LBXPFDE,renamed: same analyte under another name in 1999-2002,SPFDE,,,,Pefluorodecanoic acid | Pefluorodecanoic acid (ug/L),"PFAS_H, PFC_G",925.0
+LBXPFDO,renamed: same analyte under another name in 1999-2002,SPFDO,,,,Perflurododecanoic acid | Perflurododecanoic acid (ug/L),"PFAS_H, PFC_G",925.0
+LBXPFHP,renamed: same analyte under another name in 1999-2002,SPFHP,,,,Perfluoroheptanoic acid | Perfluoroheptanoic acid (ug/L),"PFAS_H, PFC_G",925.0
+LBXPFHS,renamed: same analyte under another name in 1999-2002,SPFHS,,,,Perfluorohexane sulfonic acid | Perfluorohexane sulfonic acid (ug/L),"PFAS_H, PFC_G",925.0
+LBXPFNA,renamed: same analyte under another name in 1999-2002,SPFNA,,,,Perfluorononanoic acid | Perfluorononanoic acid (ug/L),"PFAS_H, PFC_G",925.0
+LBXPFOA,renamed: same analyte under another name in 1999-2002,SPFOA,,,,Perfluorooctanoic acid,PFC_G,410.0
+LBXPFOS,renamed: same analyte under another name in 1999-2002,SPFOS,,,,Perfluorooctane sulfonic acid,PFC_G,410.0
+LBXPFSA,renamed: same analyte under another name in 1999-2002,SPFSA,,,,Perfluorooctane sulfonamide,PFC_G,410.0
+LBXPFUA,renamed: same analyte under another name in 1999-2002,SPFUA,,,,Perfluoroundecanoic acid | Perfluoroundecanoic acid (ug/L),"PFAS_H, PFC_G",925.0
+LBXRBF,1999-2002 only in these files; CDC has it in 2011-2014 under another name (not in file 2),LBDRFO,"Folate, RBC (ng/mL RBC)","L06_B, LAB06",2601.0,,,
+LBXRPL,1999-2002 only,,Retinyl palmitate (ug/dL) | Retinyl palmitate(ug/dL),"L06VIT_B, LAB06",2257.0,,,
+LBXRST,1999-2002 only,,Retinyl stearate (ug/dL) | Retinyl stearate(ug/dL),"L06VIT_B, LAB06",2064.0,,,
+LBXSCU,2011-2014 only,,,,,Serum Copper (ug/dL),"CUSEZN_G, CUSEZN_H",945.0
+LBXSEL,renamed: same analyte under another name in 2011-2014,"LBXSSE, LBXBSE",Selenium (ng/mL),LAB06,0.0,,,
+LBXSSE,renamed: same analyte under another name in 1999-2002,LBXSEL,,,,Serum Selenium (ug/L),"CUSEZN_G, CUSEZN_H",945.0
+LBXSZN,2011-2014 only,,,,,Serum Zinc (ug/dL),"CUSEZN_G, CUSEZN_H",944.0
+LBXTC2,1999-2002 only: in 2011-2014 measured in pooled samples only,,"3,4,4',5-Tetrachlorobiphenyl (tcb) (fg/g)","L28POC_B, LAB28POC",730.0,,,
+LBXTC2LA,1999-2002 only: lipid-adjusted copy of another column,,"3,4,4',5-Tetrachlorobiphenyl (tcb) Lipid Adjusted","L28POC_B, LAB28POC",730.0,,,
+LBXTCD,1999-2002 only: in 2011-2014 measured in pooled samples only,,"2,3,7,8-Tetrachlorodienzo-p-dioxin (tcdd) (fg/g)","L28POC_B, LAB28POC",733.0,,,
+LBXTCDLA,1999-2002 only: lipid-adjusted copy of another column,,"2,3,7,8-Tetrachlorodienzo-p-dioxin (tcdd) Lipid Adjusted","L28POC_B, LAB28POC",733.0,,,
+LBXTHG,same name in both periods,,"Mercury, total (ug/L)","L06_B, LAB06",0.0,"Blood mercury, total (ug/L)","PBCD_H, PbCd_G",2134.0
+LBXTIB,1999-2002 only,,Total iron binding capacity (ug/dL),LAB06,1208.0,,,
+LBXTLAL,2011-2014 only,,,,,o-Tolualdehyde (ng/mL),"ALDS_H, ALD_H",451.0
+LBXTNA,1999-2002 only: in 2011-2014 measured in pooled samples only,,Trans-nonachlor (ng/g),"L28POC_B, LAB28POC",812.0,,,
+LBXTNALA,1999-2002 only: lipid-adjusted copy of another column,,Trans-nonachlor Lipid Adjusted,"L28POC_B, LAB28POC",812.0,,,
+LBXV06,2011-2014 only,,,,,Blood Hexane (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1323.0
+LBXV07N,2011-2014 only,,,,,Blood Heptane (ng/mL),"VOCWBS_H, VOCWB_H",804.0
+LBXV08N,2011-2014 only,,,,,Blood Octane (ng/mL),"VOCWBS_H, VOCWB_H",801.0
+LBXV1A,2011-2014 only,,,,,"Blood 1,1-Dichloroethane (ng/mL)",VOCWB_G,579.0
+LBXV1D,2011-2014 only,,,,,"Blood 1,2-Dichlorobenzene (ng/mL)","VOCWBS_H, VOCWB_G, VOCWB_H",1380.0
+LBXV1E,2011-2014 only,,,,,"Blood 1,1-Dichloroethene (ng/mL)",VOCWB_G,590.0
+LBXV2A,2011-2014 only,,,,,"Blood 1,2-Dichloroethane (ng/mL)","VOCWBS_H, VOCWB_G, VOCWB_H",1400.0
+LBXV2C,2011-2014 only,,,,,"Blood cis-1,2-Dichloroethene (ng/mL)",VOCWB_G,577.0
+LBXV2E,2011-2014 only,,,,,"Blood 1,1,2-Trichloroethene(ng/mL)",VOCWB_G,590.0
+LBXV2T,2011-2014 only,,,,,"Blood trans-1,2-Dichloroethene (ng/mL)",VOCWB_G,578.0
+LBXV3A,renamed: same analyte under another name in 2011-2014,LBXVTE,"1,1,1-Trichloroethane Result",LAB04,0.0,,,
+LBXV3B,2011-2014 only,,,,,"Blood 1,3-Dichlorobenzene (ng/mL)","VOCWBS_H, VOCWB_G, VOCWB_H",1392.0
+LBXV4C,same name in both periods,,Blood Tetrachloroethene Result (ng/mL) | Tetrachloroethene Result,"L04VOC_B, LAB04",0.0,Blood Tetrachloroethene (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1343.0
+LBXV4E,2011-2014 only,,,,,"Blood 1,1,2,2-Tetrachloroethane (ng/mL)",VOCWB_G,563.0
+LBXVBF,same name in both periods,,Blood Bromoform Result (pg/mL) | Bromoform Result,"L04VOC_B, LAB04",0.0,Blood Bromoform (ng/mL) | Blood Bromoform (pg/mL),"VOCMWB_G, VOCWBS_H, VOCWB_H",1379.0
+LBXVBM,same name in both periods,,Blood Bromodichloromethane Result (pg/mL) | Bromodichloromethane Result,"L04VOC_B, LAB04",0.0,Blood Bromodichloromethane (ng/mL) | Blood Bromodichloromethane (pg/mL),"VOCMWB_G, VOCWBS_H, VOCWB_H",1380.0
+LBXVBZ,same name in both periods,,Benzene Result | Blood Benzene Result (ng/mL),"L04VOC_B, LAB04",0.0,Blood Benzene (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1353.0
+LBXVC6,2011-2014 only,,,,,Blood Cyclohexane (ng/mL),"VOCWBS_H, VOCWB_H",782.0
+LBXVCB,2011-2014 only,,,,,Blood Chlorobenzene (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1413.0
+LBXVCF,same name in both periods,,Blood Chloroform Result (pg/mL) | Chloroform Result,"L04VOC_B, LAB04",0.0,Blood Chloroform (ng/mL) | Blood Chloroform (pg/mL),"VOCMWB_G, VOCWBS_H, VOCWB_H",1357.0
+LBXVCM,same name in both periods,,Blood Dibromochloromethane Result (pg/mL) | Dibromochloromethane Result,"L04VOC_B, LAB04",0.0,Blood Dibromochloromethane (ng/mL) | Blood Dibromochloromethane (pg/mL),"VOCMWB_G, VOCWBS_H, VOCWB_H",1376.0
+LBXVCT,same name in both periods,,Blood Carbon Tetrachloride Result (ng/mL) | Carbon Tetrachloride Result,"L04VOC_B, LAB04",0.0,Blood Carbon Tetrachloride (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1390.0
+LBXVDB,same name in both periods,,"1,4-Dichlorobenzene Result | Blood 1,4-Dichlorobenzene Result (ng/mL)","L04VOC_B, LAB04",0.0,"Blood 1,4-Dichlorobenzene (ng/mL)","VOCWBS_H, VOCWB_G, VOCWB_H",1390.0
+LBXVDE,2011-2014 only,,,,,"Blood 1,2-Dibromoethane (ng/mL)","VOCWBS_H, VOCWB_G, VOCWB_H",1408.0
+LBXVDEE,2011-2014 only,,,,,Blood Diethyl Ether (ng/mL),"VOCWBS_H, VOCWB_H",783.0
+LBXVDM,2011-2014 only,,,,,Blood Dibromomethane (ng/mL),VOCWB_G,581.0
+LBXVDP,2011-2014 only,,,,,"Blood 1,2-Dichloropropane (ng/mL)",VOCWB_G,571.0
+LBXVDX,2011-2014 only,,,,,"Blood 1,4-Dioxane (ng/mL)","VOCWBS_H, VOCWB_G, VOCWB_H",1390.0
+LBXVEA,2011-2014 only,,,,,Blood Ethyl Acetate (ng/mL),"VOCWBS_H, VOCWB_H",811.0
+LBXVEB,same name in both periods,,Blood Ethylbenzene Result (ng/mL) | Ethylbenzene Result,"L04VOC_B, LAB04",0.0,Blood Ethylbenzene (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1350.0
+LBXVEC,2011-2014 only,,,,,Blood Chloroethane (ng/mL),"VOCWBS_H, VOCWB_H",819.0
+LBXVFN,2011-2014 only,,,,,Blood Furan (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1372.0
+LBXVHE,2011-2014 only,,,,,Blood Hexachloroethane (ng/mL),VOCWB_G,585.0
+LBXVIA,1999-2002 only,,Retinol(ug/dL) | Vitamin A (ug/dL),"L06VIT_B, LAB06",2555.0,,,
+LBXVIE,1999-2002 only,,Vitamin E (ug/dL),"L06VIT_B, LAB06",2538.0,,,
+LBXVIPB,2011-2014 only,,,,,Blood Isopropylbenzene (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1401.0
+LBXVMC,2011-2014 only,,,,,Blood Methylene Chloride (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1345.0
+LBXVMCP,2011-2014 only,,,,,Blood Methylcyclopentane (ng/mL),"VOCWBS_H, VOCWB_H",810.0
+LBXVME,same name in both periods,,Blood Methyl t-Butyl Ether (MTBE) Result (pg/mL) | Methyl t-Butyl Ether (MTBE) Result,"L04VOC_B, LAB04",0.0,Blood Methyl-tert-butyl ether (MTBE) (ng/mL),"VOCMWB_G, VOCWBS_H, VOCWB_H",1313.0
+LBXVNB,2011-2014 only,,,,,Blood Nitrobenzene (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1388.0
+LBXVOX,same name in both periods,,Blood o-Xylene Result (ng/mL) | o-Xylene Result,"L04VOC_B, LAB04",0.0,Blood o-Xylene (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1395.0
+LBXVST,1999-2002 only,,Blood Styrene Result (ng/mL) | Styrene Result,"L04VOC_B, LAB04",0.0,,,
+LBXVTC,same name in both periods,,Blood Trichloroethene Result (ng/mL) | Trichloroethene Result,"L04VOC_B, LAB04",0.0,Blood Trichloroethene (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1364.0
+LBXVTE,renamed: same analyte under another name in 1999-2002,LBXV3A,,,,"Blood 1,1,1-Trichloroethane (ng/mL)","VOCWBS_H, VOCWB_G, VOCWB_H",1377.0
+LBXVTFT,2011-2014 only,,,,,Blood aaa - Trifluorotoluene (ng/mL) | Blood aaa-Trifluorotoluene (ng/mL),"VOCWBS_H, VOCWB_H",823.0
+LBXVTHF,2011-2014 only,,,,,Blood Tetrahydrofuran (ng/mL),"VOCWBS_H, VOCWB_H",789.0
+LBXVTO,same name in both periods,,Blood Toluene Result (ng/mL) | Toluene Result,"L04VOC_B, LAB04",0.0,Blood Toluene (ng/mL),"VOCWBS_H, VOCWB_H",800.0
+LBXVTP,2011-2014 only,,,,,"Blood 1,2,3-Trichloropropane (ng/mL)","VOCWBS_H, VOCWB_G, VOCWB_H",1391.0
+LBXVVB,2011-2014 only,,,,,Blood Vinyl Bromide (ng/mL),"VOCWBS_H, VOCWB_H",811.0
+LBXVXY,same name in both periods,,Blood m-/p-Xylene Result (ng/mL) | m-/p-Xylene Result,"L04VOC_B, LAB04",0.0,Blood m-/p-Xylene (ng/mL),"VOCWBS_H, VOCWB_G, VOCWB_H",1363.0
+LBXWBF,1999-2002 only,,Bromoform Result | Water Bromoform Result (ng/mL),"L04VOC_B, LAB04",0.0,,,
+LBXWBM,1999-2002 only,,Bromodichloromethane Result | Water Bromodichloromethane Result (ng/mL),"L04VOC_B, LAB04",0.0,,,
+LBXWCF,1999-2002 only,,Chloroform Result | Water Chloroform Result,"L04VOC_B, LAB04",0.0,,,
+LBXWCM,1999-2002 only,,Dibromochloromethane Result | Water Dibromochloromethane Result (ng/mL),"L04VOC_B, LAB04",0.0,,,
+LBXWME,1999-2002 only,,Methyl tert. butyl ether (MTBE) Result | Water Methyl tert. butyl ether (MTBE) Result (ng/mL),"L04VOC_B, LAB04",0.0,,,
+LBXZBZ,1999-2002 only,,Benzene (ug/cubic meter),LAB21,0.0,,,
+LBXZCF,1999-2002 only,,Chloroform (ug/cubic meter),LAB21,0.0,,,
+LBXZDB,1999-2002 only,,"1,4-dichlorobenzene (ug/cubic meter)",LAB21,0.0,,,
+LBXZEB,1999-2002 only,,Ethylbenzene (ug/cubic meter),LAB21,0.0,,,
+LBXZMB,1999-2002 only,,MTBE (ug/cubic meter),LAB21,0.0,,,
+LBXZOX,1999-2002 only,,o-Xylene (ug/cubic meter),LAB21,0.0,,,
+LBXZTE,1999-2002 only,,Tetrachloroethene (ug/cubic meter),LAB21,0.0,,,
+LBXZTI,1999-2002 only,,Trichloroethene (ug/cubic meter),LAB21,0.0,,,
+LBXZTO,1999-2002 only,,Toluene (ug/cubic meter),LAB21,0.0,,,
+LBXZXY,1999-2002 only,,"M,p-Xylene (ug/cubic meter)",LAB21,0.0,,,
+SEPAH,renamed: same analyte under another name in 2011-2014,LBXEPAH,Surplus sera 2-(N-ethyl-perfluorooctane sulfonamido) acetate (EPAH) result (ng/ml),SSPFC_A,274.0,,,
+SMPAH,renamed: same analyte under another name in 2011-2014,LBXMPAH,Surplus sera 2-(N-methyl-perfluorooctane sulfonamido) acetate (MPAH) result (ng/ml),SSPFC_A,274.0,,,
+SPFDE,renamed: same analyte under another name in 2011-2014,"LBXPFDE, SSPFDE",Surplus sera perfluorodecanoate (PFDE) result (ng/ml),SSPFC_A,274.0,,,
+SPFDO,renamed: same analyte under another name in 2011-2014,LBXPFDO,Surplus sera perfluorododecanoate (PFDO) result (ng/ml),SSPFC_A,274.0,,,
+SPFHP,renamed: same analyte under another name in 2011-2014,"LBXPFHP, SSPFHP",Surplus sera perfluoroheptanoate (PFHP) result (ng/ml),SSPFC_A,274.0,,,
+SPFHS,renamed: same analyte under another name in 2011-2014,"LBXPFHS, SSPFHS",Surplus sera perfluorohexane sulfonate (PFHS) result (ng/ml),SSPFC_A,274.0,,,
+SPFNA,renamed: same analyte under another name in 2011-2014,"LBXPFNA, SSPFNA",Surplus sera perfluorononanoate (PFNA) result (ng/ml),SSPFC_A,274.0,,,
+SPFOA,renamed: same analyte under another name in 2011-2014,"LBXPFOA, SSNFOA, SSBFOA",Surplus sera perfluorooctanoate (PFOA) result (ng/ml),SSPFC_A,274.0,,,
+SPFOS,renamed: same analyte under another name in 2011-2014,"LBXPFOS, SSNFOS, SSMFOS",Surplus sera perfluorooctane sulfonate (PFOS) result (ng/ml),SSPFC_A,274.0,,,
+SPFSA,renamed: same analyte under another name in 2011-2014,LBXPFSA,Surplus sera perfluorooctane sulfonamide (PFSA) result (ng/ml),SSPFC_A,274.0,,,
+SPFUA,renamed: same analyte under another name in 2011-2014,"LBXPFUA, SSPFUA",Surplus sera perfluoroundecanoate (PFUA) result (ng/ml),SSPFC_A,274.0,,,
+SSBCEP,2011-2014 only,,,,,Bis(2-chloroethyl) phosphate (ug/L),"SSFLRT_H, SSFR_G",872.0
+SSBCPP,2011-2014 only,,,,,Bis(1-chloro-2-propyl) phosphate (ug/L),"SSFLRT_H, SSFR_G",874.0
+SSBDCPP,2011-2014 only,,,,,"Bis(1,3-dichloro-2-propyl) phos (ug/L) | Bis(1,3-dichloro-2-propyl) phosphate (ug/L)","SSFLRT_H, SSFR_G",867.0
+SSBFOA,renamed: same analyte under another name in 1999-2002,SPFOA,,,,Branched isomers of perfluorooctanoate (ng/mL),SSPFSU_H,493.0
+SSCLPF,2011-2014 only,,,,,9-chlorohexadecafluoro-3-oxanonane-1-sulfonate (ng/mL),SSPFSU_H,493.0
+SSDBUP,2011-2014 only,,,,,Dibutyl phosphate (ug/L),"SSFLRT_H, SSFR_G",874.0
+SSDBZP,2011-2014 only,,,,,Dibenzyl phosphate (ug/L),"SSFLRT_H, SSFR_G",878.0
+SSDCP,2011-2014 only,,,,,Di-cresyl phosphates (ug/L),SSFR_G,406.0
+SSDOCP,2011-2014 only,,,,,Di-o-cresyl phosphate (ug/L),SSFLRT_H,472.0
+SSDONA,2011-2014 only,,,,,"Adona (ammonium salt of 4,8-dioxa-3H-perfluorononanoate)  (ng/mL)",SSPFSU_H,493.0
+SSDPCP,2011-2014 only,,,,,Di-p-cresyl phosphate (ug/L),SSFLRT_H,472.0
+SSDPHP,2011-2014 only,,,,,Diphenyl phosphate (ug/L),"SSFLRT_H, SSFR_G",876.0
+SSFHPS,2011-2014 only,,,,,Perfluoroheptane sulfonic acid (ng/mL),SSPFSU_H,493.0
+SSFPEA,2011-2014 only,,,,,Perfluoropentanoic acid (ng/mL),SSPFSU_H,493.0
+SSGENX,2011-2014 only,,,,,GenX(HFPO-DA propanoateammonium salt of heptafluoropropoxy)-propanoate)(ng/mL),SSPFSU_H,493.0
+SSGLYP,2011-2014 only,,,,,Glyphosate,SSGLYP_H,472.0
+SSKLOTH,2011-2014 only,,,,,Klotho (pg/ml),"SSKL_G, SSKL_H",2090.0
+SSMFOS,renamed: same analyte under another name in 1999-2002,SPFOS,,,,Monomethyl branched isomers of PFOS (ng/mL),SSPFSU_H,493.0
+SSNFOA,renamed: same analyte under another name in 1999-2002,SPFOA,,,,Linear perfluorooctanoate (ng/mL),SSPFSU_H,493.0
+SSNFOS,renamed: same analyte under another name in 1999-2002,SPFOS,,,,Linear perfluorooctane sulfonate (PFOS) (ng/mL),SSPFSU_H,493.0
+SSPFBA,2011-2014 only,,,,,Perflurobutanoic acid (ng/mL),SSPFSU_H,493.0
+SSPFBS,2011-2014 only,,,,,Perfluorobutane sulfonic acid (ng/mL),"SSPFAC_H, SSPFSU_H",493.0
+SSPFDE,renamed: same analyte under another name in 1999-2002,SPFDE,,,,Pefluorodecanoic acid (ng/mL),"SSPFAC_H, SSPFSU_H",493.0
+SSPFHA,2011-2014 only,,,,,Perfluorohexanoic acid (ng/mL),SSPFSU_H,493.0
+SSPFHP,renamed: same analyte under another name in 1999-2002,SPFHP,,,,Perfluoroheptanoic acid (ng/mL),"SSPFAC_H, SSPFSU_H",493.0
+SSPFHS,renamed: same analyte under another name in 1999-2002,SPFHS,,,,Perfluorohexane sulfonic acid (ng/mL),"SSPFAC_H, SSPFSU_H",493.0
+SSPFNA,renamed: same analyte under another name in 1999-2002,SPFNA,,,,Perfluorononanoic acid (ng/mL),"SSPFAC_H, SSPFSU_H",493.0
+SSPFUA,renamed: same analyte under another name in 1999-2002,SPFUA,,,,Perfluoroundecanoic acid (ng/mL),"SSPFAC_H, SSPFSU_H",493.0
+SSTBBA,2011-2014 only,,,,,"2,3,4,5-tetrabromobenzoic acid (ug/L)","SSFLRT_H, SSFR_G",878.0
+SSURHIBP,2011-2014 only,,,,,Mono-2-hydroxy-iso-butyl phthalate (ng/mL),SSPHTE_H,493.0
+SSURMHBP,2011-2014 only,,,,,Mono-3-hydroxy-n-butyl phthalate (ng/mL),SSPHTE_H,493.0
+SSXNO3,renamed: same analyte under another name in 2011-2014,URXNO3,Continuous variable describing urinary concentration of nitrate (NO3) (ug/L). Limit of detection: 700 ug/L.,SSNO3P_B,441.0,,,
+SSXSCN,renamed: same analyte under another name in 2011-2014,URXSCN,Continuous variable describing urinary concentration of  Thiocyanate (SCN) (ug/L). Limit of detection: 20 ug/L.,SSNO3P_B,441.0,,,
+SSXUP8,renamed: same analyte under another name in 2011-2014,URXUP8,Urinary Perchlorate (ug/L),SSNO3P_B,441.0,,,
+URDTNE2,2011-2014 only,,,,,Total Nicotine Equivalents (TNE) - 2 (nmol/mL),"UCOTS_H, UCOT_H",605.0
+URDTNE3,2011-2014 only,,,,,Total Nicotine Equivalents (TNE) - 3 (nmol/mL),"UCOTS_H, UCOT_H",181.0
+URDTNE6,2011-2014 only,,,,,Total Nicotine Equivalents (TNE) - 6 (nmol/mL),"UCOTS_H, UCOT_H",181.0
+URDUCD,renamed: same analyte under another name in 2011-2014,URXUCD,"Cadmium, urine (ng/mL)","L06HM_B, LAB06HM",824.0,,,
+URDUCDLC,"same name in both periods (comment code, not an exposure)",,Urinary cadmium comment code,"L06HM_B, LAB06HM",824.0,Urinary Cadmium comment code,"UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URX14D,2011-2014 only,,,,,"2,5-dichlorophenol (ug/L) | 2,5-dichlorophenol (ug/L) result","EPHPP_H, PP_G",987.0
+URX1DC,2011-2014 only,,,,,"N-Acetyl-S-(1,2-dichlorovinyl)-L-Cysteine (ng/mL) | N-acetyl-S-(1,2-dichlorovinyl)-L-cysteine (ng/mL)","UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1128.0
+URX1NP,2011-2014 only,,,,,"1-Aminonaphthalene, urine (pg/mL)","AAS_H, AA_H",559.0
+URX24D,same name in both periods,,"2,4-D (ug/L) | 2,4-D (ug/L) result","LAB26PP, l26PP_B",440.0,"2,4-dicholorphenoxyacetic acid (ug/L)","UPHOPM_G, UPHOPM_H",946.0
+URX25T,1999-2002 only,,"2,4,5-T (ug/L) | 2,4,5-T (ug/L) result","LAB26PP, l26PP_B",458.0,,,
+URX2DC,2011-2014 only,,,,,"N-Acetyl-S-(2,2-Dichlorovinyl)-L-Cysteine (ng/mL) | N-acetyl-S-(2,2-dichlorovinyl)-L-cysteine (ng/mL)","UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1152.0
+URX2MH,2011-2014 only,,,,,2-Methylhippuric acid (ng/mL) | 2-methylhippuric acid (ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1115.0
+URX2NP,2011-2014 only,,,,,"2-Aminonaphthalene, urine (pg/mL)","AAS_H, AA_H",569.0
+URX34M,2011-2014 only,,,,,3-Methylhippuric acid & 4-Methylhippuric acid(ng/mL) | 3-methylhippuric acid & 4-methylhippuric acid(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1165.0
+URX4BP,2011-2014 only,,,,,"4-Aminobiphenyl, urine (pg/mL)","AAS_H, AA_H",581.0
+URX4FP,same name in both periods,,4-fluoro-3-phenoxybenzoic (ug/L) acid | 4-fluoro-3-phenoxybenzoic acid (ug/L),"LAB26PP, l26PP_B",458.0,4-fluoro-3-phenoxy-benzoic acid (ug/L),"UPHOPM_G, UPHOPM_H",944.0
+URXAAC,2011-2014 only,,,,,"2-Amino-9H-pyrido[2,3-b]indole (A-a-C) (pg/mL)","HCAAS_H, HCAA_H",602.0
+URXAAM,2011-2014 only,,,,,N-Acetyl-S-(2-carbamoylethyl)-L-Cysteine(ng/mL) | N-acetyl-S-(2-carbamoylethyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1133.0
+URXACE,1999-2002 only,,Acetochlor mercapturate,l26PP_B,457.0,,,
+URXALA,1999-2002 only,,Alachlor mercapturate (ug/L),LAB26PP,0.0,,,
+URXAMC,2011-2014 only,,,,,N-Acetyl-S-(N-methylcarbamoyl)-L-Cysteine(ng/mL) | N-acetyl-S-(N-methylcarbamoyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1165.0
+URXANBT,2011-2014 only,,,,,"Anabasine, urine (ng/mL)","UCOTS_H, UCOT_H",181.0
+URXANS,2011-2014 only,,,,,"o-Anisidine, urine (pg/mL)","AAS_H, AA_H",529.0
+URXANTT,2011-2014 only,,,,,"Anatabine, urine (ng/mL)","UCOTS_H, UCOT_H",181.0
+URXATC,2011-2014 only,,,,,2-Aminothiazoline-4-carboxylic acid(ng/mL) | 2-aminothiazoline-4-carboxylic acid(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1145.0
+URXATZ,1999-2002 only,,Atrazine mercapturate (ug/L) | Atrazine mercapturate (ug/L) result,"LAB26PP, l26PP_B",446.0,,,
+URXBMA,2011-2014 only,,,,,N-Acetyl-S-(benzyl)-L-Cysteine(ng/mL) | N-acetyl-S-(benzyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1166.0
+URXBP3,2011-2014 only,,,,,Urinary 2-Hydroxy-4-metoxybenzophenone (Benzophenone-3),"EPHPP_H, EPH_G",987.0
+URXBPF,2011-2014 only,,,,,"Urinary 4,4' dihydroxydiphenylmethane",EPHPP_H,530.0
+URXBPH,2011-2014 only,,,,,Urinary Bisphenol A (ng/mL),"EPHPP_H, EPH_G",987.0
+URXBPM,2011-2014 only,,,,,N-Acetyl-S-(n-propyl)-L-Cysteine(ng/mL) | N-acetyl-S-(n-propyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1155.0
+URXBPS,2011-2014 only,,,,,"Urinary 4,4'sulfonyldiphenol",EPHPP_H,530.0
+URXBUP,2011-2014 only,,,,,Butyl paraben (ng/ml),"EPHPP_H, EPH_G",987.0
+URXCB3,1999-2002 only,,"cis-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropane carboxylic acid","LAB26PP, l26PP_B",458.0,,,
+URXCBF,1999-2002 only,,Carbofuranphenol (ug/L) | Carbofuranphenol (ug/L) result,"LAB26PP, l26PP_B",450.0,,,
+URXCCC,1999-2002 only,,"cis-3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropane carboxylic acid","LAB26PP, l26PP_B",458.0,,,
+URXCEM,2011-2014 only,,,,,N-Acetyl-S- (2-Carboxyethyl)-L-Cysteine(ng/mL) | N-acetyl-S- (2-carboxyethyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1167.0
+URXCMH,1999-2002 only,,3-chloro-7-hydroxy-4-methyl-2H-chromen-2-one/ol,l26PP_B,444.0,,,
+URXCNP,2011-2014 only,,,,,Mono(carboxynonyl) Phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXCOP,2011-2014 only,,,,,Mono(carboxyoctyl) Phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXCOTT,2011-2014 only,,,,,"Total Cotinine, urine (ng/mL)","UCOTS_H, UCOT_H",605.0
+URXCOXT,2011-2014 only,,,,,"Cotinine-n-oxide, urine (ng/mL)","UCOTS_H, UCOT_H",181.0
+URXCPM,same name in both periods,,"3,5,6-trichloropyridinol (ug/L) | 3,5,6-trichloropyridinol (ug/L) result","LAB26PP, l26PP_B",452.0,"3,5,6-trichloropyridinol (ug/L)",UPHOPM_H,502.0
+URXCYM,2011-2014 only,,,,,N-Acetyl-S-(2-cyanoethyl)-L-Cysteine(ng/mL) | N-acetyl-S-(2-cyanoethyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1151.0
+URXDAZ,1999-2002 only,,Daidzein (ng/mL),"PHPYPA, PHPYPA_B",878.0,,,
+URXDCB,2011-2014 only,,,,,"2,4-dichlorophenol (ug/L) | 2,4-dichlorophenol (ug/L) result","EPHPP_H, PP_G",987.0
+URXDEA,2011-2014 only,,,,,3-(Ethlycarbamoyl) benzoic acid (ug/L),"DEET_G, DEET_H",946.0
+URXDEE,same name in both periods,,DEET (ug/L),"LAB26PP, l26PP_B",458.0,"N, N-Diethy-meta-toluamide (DEET) (ug/L)","DEET_G, DEET_H",950.0
+URXDHB,2011-2014 only,,,,,"N-Acetyl-S- (3,4-Dihidroxybutyl)-L-Cysteine(ng/mL) | N-acetyl-S- (3,4-dihidroxybutyl)-L-cysteine(ng/mL)","UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1170.0
+URXDHD,2011-2014 only,,,,,"N, N-Diethyl-3-(hydroxymethyl) benzamide (DHMB) (ug/L)","DEET_G, DEET_H",948.0
+URXDIZ,renamed: same analyte under another name in 2011-2014,URXOXY,Oxypyrimidine (ug/L) | Oxypyrimidine (ug/L) result,"LAB26PP, l26PP_B",458.0,,,
+URXDMA,1999-2002 only,,o-Desmethylangolensin (O-DMA) (ng/mL),"PHPYPA, PHPYPA_B",841.0,,,
+URXDMN,2011-2014 only,,,,,"2,6-Dimethylaniline, urine (pg/mL)","AAS_H, AA_H",549.0
+URXDPM,2011-2014 only,,,,,N-Acetyl-S-(dimethylphenyl)-L-Cysteine(ng/mL) | N-acetyl-S-(dimethylphenyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1134.0
+URXDPY,1999-2002 only,,2-(diethylamino)-6-methylpyrimidin-4-ol/one,l26PP_B,450.0,,,
+URXECP,2011-2014 only,,,,,Mono-2-ethyl-5-carboxypentyl phthalate | Mono-2-ethyl-5-carboxypentyl phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXEPB,2011-2014 only,,,,,Ethyl paraben (ng/ml),"EPHPP_H, EPH_G",987.0
+URXEQU,1999-2002 only,,Equol (ng/mL),"PHPYPA, PHPYPA_B",810.0,,,
+URXETD,1999-2002 only,,Enterodiol (ng/mL),"PHPYPA, PHPYPA_B",873.0,,,
+URXETL,1999-2002 only,,Enterolactone (ng/mL),"PHPYPA, PHPYPA_B",878.0,,,
+URXGAM,2011-2014 only,,,,,N-Acetyl-S-(2-carbamoyl-2-hydroxyethyl)-L-Cysteine(ng/mL) | N-acetyl-S-(2-carbamoyl-2-hydroxyethyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1169.0
+URXGLP1,2011-2014 only,,,,,"2-Amino-6-methyldipyrido[1,2-a:3',2'-d]imidazole (Glu-P-1) (pg/mL) | 2-Amino-6-methyldipyrido[1,2-a:3',2'-d]imidazole (Glu-P1) (pg/mL)","HCAAS_H, HCAA_H",605.0
+URXGLP2,2011-2014 only,,,,,"2-Aminodipyrido[1,2-a:3',2'-d] imidazole (GLU-P-2) (pg/mL) | 2-Aminodipyrido[1,2-a:3',2'-d] imidazole (GLU-P2) (pg/mL)","HCAAS_H, HCAA_H",605.0
+URXGNS,1999-2002 only,,Genistein (ng/mL),"PHPYPA, PHPYPA_B",878.0,,,
+URXHCTT,2011-2014 only,,,,,"Total Hydroxycotinine, urine (ng/mL)","UCOTS_H, UCOT_H",605.0
+URXHEM,2011-2014 only,,,,,N-Acetyl-S- (2-Hydroxyethyl)-L-Cysteine(ng/mL) | N-acetyl-S-(2-hydroxyethyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1159.0
+URXHM,2011-2014 only,,,,,Harman (pg/mL),"HCAAS_H, HCAA_H",605.0
+URXHP2,2011-2014 only,,,,,N-Acetyl-S- (2-hydroxypropyl)-L-Cysteine(ng/mL) | N-acetyl-S- (2-hydroxypropyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1159.0
+URXHPM,2011-2014 only,,,,,N-Acetyl-S- (3-Hydroxypropyl)-L-Cysteine(ng/mL) | N-acetyl-S- (3-hydroxypropyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1164.0
+URXIQ,2011-2014 only,,,,,"2-amino-3-methyl-3H-imidazo[4,5-f]quinolone  (IQ) (pg/mL) | 2-amino-3-methyl-3H-imidazo[4,5-f]quinolone (IQ) (pg/mL)","HCAAS_H, HCAA_H",605.0
+URXMAAC,2011-2014 only,,,,,"2-Amino-3-methyl-9H-pyriodo[2,3-b]indole (MeA-a-C) (pg/mL)","HCAAS_H, HCAA_H",602.0
+URXMAD,2011-2014 only,,,,,Mandelic acid(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1152.0
+URXMAL,1999-2002 only,,Malathion diacid (ug/L),LAB26PP,0.0,,,
+URXMB1,2011-2014 only,,,,,N-Acetyl-S-(1-HydroxyMethyl)-2-Propenyl)-L-Cysteine(ng/mL) | N-acetyl-S-(1-hydroxyMethyl)-2-Propenyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1156.0
+URXMB2,2011-2014 only,,,,,N-Acetyl-S- (2-hydroxy-3-butenyl)-L-Cysteine (ng/mL) | N-acetyl-S- (2-hydroxy-3-butenyl)-L-cysteine (ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1166.0
+URXMB3,2011-2014 only,,,,,N-Acetyl-S- (4-hydroxy-2-butenyl)-L-Cysteine (ng/mL) | N-acetyl-S- (4-hydroxy-2-butenyl)-L-cysteine (ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1139.0
+URXMBP,same name in both periods,,Mono-n-butyl phthalate (ng/mL),"PHPYPA, PHPYPA_B",874.0,Mono-n-butyl phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXMC1,same name in both periods,,Mono-(3-carboxypropyl) phthalate,PHPYPA_B,462.0,Mono-(3-carboxypropyl) phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXMCP,1999-2002 only,,Mono-cyclohexyl phthalate (ng/mL),"PHPYPA, PHPYPA_B",874.0,,,
+URXMEP,same name in both periods,,Mono-ethyl phthalate (ng/mL),"PHPYPA, PHPYPA_B",870.0,Mono-ethyl phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXMET,1999-2002 only,,Metolachlor mercapturate (ug/L) result,l26PP_B,458.0,,,
+URXMHH,same name in both periods,,Mono-(2-ethyl-5-hydroxyhexyl) phthalate,PHPYPA_B,462.0,Mono-(2-ethl-5-hydrxhxyl) phthte (ng/mL) | Mono-(2-ethyl-5-hydroxyhexyl) phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXMHNC,2011-2014 only,,,,,"Cyclohexane 1,2-dicarboxylic acid monohydroxy isononyl ester  (ng/mL) | MHNC (ng/mL)","PHTHTE_G, PHTHTE_H",987.0
+URXMHP,same name in both periods,,Mono-(2-ethyl)-hexyl phthalate (ng/mL),"PHPYPA, PHPYPA_B",874.0,Mono-(2-ethyl)-hexyl phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXMIB,same name in both periods,,Mono-isobutyl pthalate,PHPYPA_B,462.0,Mono-isobutyl phthalate | Mono-isobutyl phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXMNM,same name in both periods,,Mono-n-methyl phthalate,PHPYPA_B,462.0,Mono-n-methyl phthalate,PHTHTE_G,457.0
+URXMNP,same name in both periods,,Mono-isononyl phthalate (ng/mL),"PHPYPA, PHPYPA_B",874.0,Mono-isononyl phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXMOH,same name in both periods,,Mono-(2-ethyl-5-oxohexyl) phthalate,PHPYPA_B,462.0,Mono-(2-ethyl-5-oxohexyl) phthalate | Mono-(2-ethyl-5-oxohexyl) phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXMOP,1999-2002 only,,Mono-n-octyl phthalate (ng/mL),"PHPYPA, PHPYPA_B",874.0,,,
+URXMPB,2011-2014 only,,,,,Methyl paraben (ng/ml),"EPHPP_H, EPH_G",987.0
+URXMZP,same name in both periods,,Mono-benzyl phthalate (ng/mL),"PHPYPA, PHPYPA_B",874.0,Mono-benzyl phthalate (ng/mL),"PHTHTE_G, PHTHTE_H",987.0
+URXNAB,2011-2014 only,,,,,"N'-Nitrosanabasine (NAB), urine (ng/mL)",TSNA_H,1537.0
+URXNAL,2011-2014 only,,,,,Urinary 4-(Methylnitrosamino)-1-(3-pyridyl)-1-Butanol (NNAL) (ng/mL) | Urinary Total NNAL (ng/mL),"COTNAL_G, TSNA_H",2859.0
+URXNAT,2011-2014 only,,,,,"N'-Nitrosanatabine (NAT), urine (ng/mL)",TSNA_H,1539.0
+URXNDEA,2011-2014 only,,,,,N-Nitrosodiethylamine (NDEA) (ng/L),"VNAS_H, VNA_H",570.0
+URXNHM,2011-2014 only,,,,,Norharman (pg/mL),"HCAAS_H, HCAA_H",598.0
+URXNICT,2011-2014 only,,,,,"Nicotine, urine (ng/mL)","UCOTS_H, UCOT_H",181.0
+URXNMEA,2011-2014 only,,,,,N-Nitrosoethylmethylamine (NMEA) (ng/L),"VNAS_H, VNA_H",581.0
+URXNMOR,2011-2014 only,,,,,N-Nitrosomorpholine (NMOR) (ng/L) | N­-Nitrosomorpholine (NMOR) (ng/L),"VNAS_H, VNA_H",551.0
+URXNNCT,2011-2014 only,,,,,"Nornicotine, urine (ng/mL)","UCOTS_H, UCOT_H",181.0
+URXNNN,2011-2014 only,,,,,"N'-Nitrosonornicotine (NNN), urine (ng/mL)",TSNA_H,1528.0
+URXNO3,renamed: same analyte under another name in 1999-2002,SSXNO3,,,,Urinary nitrate (ng/mL),"PERNTS_G, PERNTS_H, PERNT_G, PERNT_H",1174.0
+URXNOXT,2011-2014 only,,,,,"Nicotine-1 N-oxide, urine (ng/mL)","UCOTS_H, UCOT_H",181.0
+URXNPIP,2011-2014 only,,,,,N-Nitrosopiperidine (NPIP) (ng/L),"VNAS_H, VNA_H",589.0
+URXNPYR,2011-2014 only,,,,,N-Nitrosopyrrolidine (NPYR) (ng/L),"VNAS_H, VNA_H",604.0
+URXOP1,same name in both periods,,Dimethylphosphate (ug/L) | Dimethylphosphate (ug/L) result,"LAB26PP, l26PP_B",448.0,Dimethylphosphate (ng/mL),OPD_G,434.0
+URXOP2,same name in both periods,,Diethylphosphate (ug/L) | Diethylphosphate (ug/L)result,"LAB26PP, l26PP_B",448.0,Diethylphosphate (ng/mL),OPD_G,436.0
+URXOP3,same name in both periods,,Dimethylthiophosphate (ug/L) | Dimethylthiophosphate (ug/L) result,"LAB26PP, l26PP_B",448.0,Dimethylthiophosphate (ng/mL),OPD_G,437.0
+URXOP4,same name in both periods,,Diethylthiophosphate (ug/L) | Diethylthiophosphate (ug/L) result,"LAB26PP, l26PP_B",447.0,Diethylthiophosphate (ng/mL),OPD_G,428.0
+URXOP5,same name in both periods,,Dimethyldithiophosphate (ug/L) | Dimethyldithiophosphate (ug/L) result,"LAB26PP, l26PP_B",447.0,Dimethyldithiophosphate (ng/mL),OPD_G,438.0
+URXOP6,same name in both periods,,Diethyldithiophosphate (ug/L) | Diethyldithiophosphate (ug/L) result,"LAB26PP, l26PP_B",447.0,Diethyldithiophosphate (ng/mL),OPD_G,438.0
+URXOPM,same name in both periods,,3-phenoxybenzoic (ug/L) acid result | 3-phenoxybenzoic acid (ug/L),"LAB26PP, l26PP_B",458.0,3-phenoxybenzoic acid (ug/L),"UPHOPM_G, UPHOPM_H",943.0
+URXOTD,2011-2014 only,,,,,"o-Toluidine, urine (pg/mL)","AAS_H, AA_H",561.0
+URXOXY,renamed: same analyte under another name in 1999-2002,URXDIZ,,,,2-isopropyl-4-methyl-pyrimidinol (ug/L),"UPHOPM_G, UPHOPM_H",944.0
+URXP01,same name in both periods,,1-napthol,PHPYPA_B,459.0,1-Hydroxynaphthalene (ng/L) | 1-hydroxynaphthalene (ng/L),"PAHS_G, PAHS_H, PAH_G, PAH_H",1064.0
+URXP02,same name in both periods,,2-napthol,PHPYPA_B,459.0,2-Hydroxynaphthalene (ng/L) | 2-hydroxynaphthalene (ng/L),"PAHS_G, PAHS_H, PAH_G, PAH_H",1064.0
+URXP03,same name in both periods,,3-fluorene (ng/L),PHPYPA_B,456.0,3-Hydroxyfluorene (ng/L) | 3-hydroxyfluorene (ng/L),"PAHS_G, PAHS_H, PAH_G, PAH_H",1069.0
+URXP04,same name in both periods,,2-fluorene (ng/L),PHPYPA_B,456.0,2-Hydroxyfluorene (ng/L) | 2-hydroxyfluorene (ng/L),"PAHS_G, PAHS_H, PAH_G, PAH_H",1070.0
+URXP05,same name in both periods,,3-phenanthrene (ng/L),PHPYPA_B,457.0,3-hydroxyphenanthrene (ng/L),"PAHS_G, PAH_G",557.0
+URXP06,same name in both periods,,1-phenanthrene (ng/L),PHPYPA_B,457.0,1-Hydroxyphenanthrene (ng/L) | 1-hydroxyphenanthrene (ng/L),"PAHS_G, PAHS_H, PAH_G, PAH_H",1070.0
+URXP07,same name in both periods,,2-phenanthrene (ng/L),PHPYPA_B,457.0,2-hydroxyphenanthrene (ng/L),"PAHS_G, PAH_G",555.0
+URXP09,1999-2002 only,,3-fluoranthene (ng/L),"PHPYPA, PHPYPA_B",362.0,,,
+URXP10,same name in both periods,,1-pyrene (ng/L),PHPYPA_B,457.0,1-Hydroxypyrene (ng/L) | 1-hydroxypyrene (ng/L),"PAHS_G, PAHS_H, PAH_G, PAH_H",1070.0
+URXP17,2011-2014 only,,,,,9-hydroxyfluorene (ng/L),"PAHS_G, PAH_G",558.0
+URXP19,2011-2014 only,,,,,4-phenanthrene (ng/L),"PAHS_G, PAH_G",555.0
+URXP25,2011-2014 only,,,,,2-Hydroxyphenanthrene (ng/L) & 3-Hydroxyphenanthrene (ng/L),"PAHS_H, PAH_H",512.0
+URXPAR,same name in both periods,,Paranitrophenol (ug/L) | Paranitrophenol (ug/L) result,"LAB26PP, l26PP_B",448.0,para-Nitrophenol (ug/L),"UPHOPM_G, UPHOPM_H",912.0
+URXPHE,2011-2014 only,,,,,N-Acetyl-S-(phenyl-2-hydroxyethyl)-L-Cysteine(ng/mL) | N-acetyl-S-(phenyl-2-hydroxyethyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1162.0
+URXPHG,2011-2014 only,,,,,Phenylglyoxylic acid(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1151.0
+URXPHIP,2011-2014 only,,,,,"2-Amino-1-methyl-6-phenylimidazo[4,5-b]pyridine  (PhIP) (pg/mL) | 2-Amino-1-methyl-6-phenylimidazo[4,5-b]pyridine  (PhlP) (pg/mL)","HCAAS_H, HCAA_H",605.0
+URXPMA,2011-2014 only,,,,,N-Acetyl-S-(phenyl)-L-Cysteine(ng/mL) | N-acetyl-S-(phenyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1154.0
+URXPMM,2011-2014 only,,,,,N-Acetyl-S-(3-hydroxypropyl-1-methyl)-L-Cysteine(ng/mL) | N-acetyl-S-(3-hydroxypropyl-1-methyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1154.0
+URXPPB,2011-2014 only,,,,,Propyl paraben (ng/ml),"EPHPP_H, EPH_G",987.0
+URXPPX,1999-2002 only,,2-isopropoxyphenol (ug/L) | 2-isopropoxyphenol (ug/L) result,"LAB26PP, l26PP_B",441.0,,,
+URXSCN,renamed: same analyte under another name in 1999-2002,SSXSCN,,,,Urinary thiocyanate (ng/mL),"PERNTS_G, PERNTS_H, PERNT_G, PERNT_H",1173.0
+URXTCC,same name in both periods,,"trans-3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropane carboxylic acid","LAB26PP, l26PP_B",457.0,"Trans-3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropane carboxylic acid (ug/L)","UPHOPM_G, UPHOPM_H",903.0
+URXTCV,2011-2014 only,,,,,N-Acetyl-S-(trichlorovinyl)-L-Cysteine(ng/mL) | N-acetyl-S-(trichlorovinyl)-L-cysteine(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1167.0
+URXTLC,2011-2014 only,,,,,Urinary Triclocarban (ng/mL),EPHPP_H,530.0
+URXTRP1,2011-2014 only,,,,,"3-Amino-1,4-dimethyl-5H-pyrido[4,3-b]indole (Trp-P-1) (pg/mL)","HCAAS_H, HCAA_H",605.0
+URXTRP2,2011-2014 only,,,,,"1-Methyl-3-amino-5H-pyrido[4,3-b]indole (Trp-P-2) (pg/mL)","HCAAS_H, HCAA_H",605.0
+URXTRS,2011-2014 only,,,,,"Urinary  2,4,4'-Trichloro-2'-hydroxyphenyl ether (Triclosan) | Urinary  2,4,4’-Trichloro-2’-hydroxyphenyl ether (Triclosan)","EPHPP_H, EPH_G",987.0
+URXTTC,2011-2014 only,,,,,2-Thioxothiazolidine-4-carboxylic acid(ng/mL) | 2-thioxothiazolidine-4-carboxylic acid(ng/mL),"UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",1170.0
+URXUAB,2011-2014 only,,,,,Urinary Arsenobetaine (ug/L),"UASS_G, UASS_H, UAS_G, UAS_H",1189.0
+URXUAC,2011-2014 only,,,,,Urinary Arsenocholine (ug/L),"UASS_G, UASS_H, UAS_G, UAS_H",1189.0
+URXUAS,2011-2014 only,,,,,"Urinary arsenic, total (ug/L)","UASS_G, UAS_G, UTASS_H, UTAS_H",1186.0
+URXUAS3,2011-2014 only,,,,,Urinary Arsenous acid (ug/L),"UASS_G, UASS_H, UAS_G, UAS_H",1189.0
+URXUAS5,2011-2014 only,,,,,Urinary Arsenic acid (ug/L),"UASS_G, UASS_H, UAS_G, UAS_H",1189.0
+URXUBA,same name in both periods,,"Barium, urine (ng/mL)","L06HM_B, LAB06HM",820.0,"Barium, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URXUBE,1999-2002 only,,"Beryllium, urine (ng/mL)","L06HM_B, LAB06HM",872.0,,,
+URXUCD,renamed: same analyte under another name in 1999-2002,URDUCD,,,,"Cadmium, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URXUCO,same name in both periods,,"Cobalt, urine (ng/mL)","L06HM_B, LAB06HM",872.0,"Cobalt, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URXUCR,same name in both periods,,"Creatinine, urine (mg/dL)","L06HM_B, L06UIO_B, L16_B, LAB06HM, LAB16, LAB26PP, PHPYPA, PHPYPA_B, SSNO3P_B, l26PP_B",2639.0,"Creatinine, urine (mg/dL) | Urinary Creatinine | Urinary Creatinine (mg/dL) | Urinary creatinine | Urinary creatinine (mg/dL)","ALB_CR_G, ALB_CR_H, COTNAL_G, CUSEZN_G, CUSEZN_H, DEET_G, DEET_H, EPHPP_H, EPH_G, PAHS_G, PAHS_H, PAH_G, PAH_H, PERNTS_G, PERNTS_H, PERNT_G, PERNT_H, PHTHTE_G, PHTHTE_H, PP_G, SSPHTE_H, UASS_G, UASS_H, UAS_G, UAS_H, UHG_G, UHG_H, UHMS_G, UHM_G, UIO_G, UIO_H, UMS_H, UM_H, UTASS_H, UTAS_H, UVOCS_G, UVOCS_H, UVOC_G, UVOC_H",2960.0
+URXUCS,same name in both periods,,"Cesium, urine (ng/mL)","L06HM_B, LAB06HM",872.0,"Cesium, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URXUDMA,2011-2014 only,,,,,Urinary Dimethylarsinic acid (ug/L),"UASS_G, UASS_H, UAS_G, UAS_H",1189.0
+URXUHG,same name in both periods,,"Mercury, urine (ng/mL)","L06_B, LAB06",0.0,"Mercury, urine (ug/L)","UHG_G, UHG_H",978.0
+URXUIO,same name in both periods,,"Iodine, urine (ng/mL)",L06UIO_B,458.0,"Iodine, urine (ug/L)","UIO_G, UIO_H",978.0
+URXUMMA,2011-2014 only,,,,,Urinary Monomethylarsonic acid (ug/L),"UASS_G, UASS_H, UAS_G, UAS_H",1189.0
+URXUMN,2011-2014 only,,,,,"Manganese, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URXUMO,same name in both periods,,"Molybdenum, urine (ng/mL)","L06HM_B, LAB06HM",824.0,"Molybdenum, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URXUP8,renamed: same analyte under another name in 1999-2002,SSXUP8,,,,Urinary perchlorate (ng/mL),"PERNTS_G, PERNTS_H, PERNT_G, PERNT_H",1174.0
+URXUPB,same name in both periods,,"Lead, urine (ng/mL)","L06HM_B, LAB06HM",872.0,"Lead, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URXUPT,1999-2002 only,,"Platinum, urine (ng/mL)","L06HM_B, LAB06HM",872.0,,,
+URXUSB,same name in both periods,,"Antimony, urine (ng/mL)","L06HM_B, LAB06HM",834.0,"Antimony, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URXUSN,2011-2014 only,,,,,"Tin, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URXUSR,2011-2014 only,,,,,"Strontium, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1185.0
+URXUTL,same name in both periods,,"Thallium, urine (ng/mL)","L06HM_B, LAB06HM",854.0,"Thallium, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
+URXUTM,2011-2014 only,,,,,Urinary Trimethylarsine Oxide (ug/L),"UASS_G, UAS_G",566.0
+URXUTU,same name in both periods,,"Tungsten, urine (ng/mL)","L06HM_B, LAB06HM",847.0,"Tungsten, urine (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1184.0
+URXUUR,same name in both periods,,"Uranium, urine (ng/mL)",L06HM_B,442.0,"Uranium, urinary (ug/L)","UHMS_G, UHM_G, UMS_H, UM_H",1187.0
