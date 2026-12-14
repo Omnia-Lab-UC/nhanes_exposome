@@ -1,0 +1,26 @@
+cycle,table,holds,columns_to_keep,n_exposures,url
+1999-2000,DEMO,"design variables (strata, sampling units) and the exam weight","SEQN, SDMVSTRA, SDMVPSU, WTMEC2YR, WTMEC4YR",20,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/DEMO.xpt
+1999-2000,LAB06HM,subsample weight,"SEQN, WTSHM4YR",12,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/LAB06HM.xpt
+1999-2000,LAB28POC,subsample weight,"SEQN, WTSPO2YR, WTSPO4YR",100,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/LAB28POC.xpt
+1999-2000,PHPYPA,subsample weight,"SEQN, WTSPH2YR, WTSPH4YR",25,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/PHPYPA.xpt
+2001-2002,DEMO_B,"design variables (strata, sampling units) and the exam weight","SEQN, SDMVSTRA, SDMVPSU, WTMEC2YR, WTMEC4YR",18,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/DEMO_B.xpt
+2001-2002,L06HM_B,subsample weight,"SEQN, WTSHM2YR, WTSHM4YR",13,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/L06HM_B.xpt
+2001-2002,L06UIO_B,subsample weight,"SEQN, WTUIO2YR",1,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/L06UIO_B.xpt
+2001-2002,L28POC_B,subsample weight,"SEQN, WTSPO2YR, WTSPO4YR",128,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/L28POC_B.xpt
+2001-2002,PHPYPA_B,subsample weight,"SEQN, WTSPH2YR, WTSPH4YR",26,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/PHPYPA_B.xpt
+2001-2002,SSNO3P_B,subsample weight (its own WTUIO2YR: do not mix with L06UIO_B's),"SEQN, WTUIO2YR",3,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/SSNO3P_B.xpt
+2001-2002,l26PP_B,subsample weight,"SEQN, WTSPP2YR",24,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/l26PP_B.xpt
+2011-2012,DEMO_G,"design variables (strata, sampling units) and the exam weight","SEQN, SDMVSTRA, SDMVPSU, WTMEC2YR",14,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.xpt
+2011-2012,CUSEZN_G,subsample weight,"SEQN, WTSA2YR",102,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/CUSEZN_G.xpt
+2011-2012,DEET_G,subsample weight,"SEQN, WTSC2YR",15,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEET_G.xpt
+2011-2012,SSFR_G,subsample weight,"SEQN, WTSSBG2Y",8,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SSFR_G.xpt
+2011-2012,VOCMWB_G,subsample weight,"SEQN, WTSVOC2Y",38,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/VOCMWB_G.xpt
+2013-2014,DEMO_H,"design variables (strata, sampling units) and the exam weight","SEQN, SDMVSTRA, SDMVPSU, WTMEC2YR",8,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt
+2013-2014,AA_H,subsample weight,"SEQN, WTSA2YR",99,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/AA_H.xpt
+2013-2014,ALD_H,subsample weight,"SEQN, WTALD2YR",12,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/ALD_H.xpt
+2013-2014,DEET_H,subsample weight,"SEQN, WTSC2YR",10,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEET_H.xpt
+2013-2014,EPHPP_H,subsample weight,"SEQN, WTSB2YR",33,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/EPHPP_H.xpt
+2013-2014,IHGEM_H,subsample weight,"SEQN, WTSH2YR",8,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/IHGEM_H.xpt
+2013-2014,SSFLRT_H,subsample weight,"SEQN, WTSSCH2Y",10,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SSFLRT_H.xpt
+2013-2014,SSPFSU_H,subsample weight,"SEQN, WTSSBH2Y",19,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SSPFSU_H.xpt
+2013-2014,VOCWB_H,subsample weight,"SEQN, WTSVOC2Y",39,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/VOCWB_H.xpt
