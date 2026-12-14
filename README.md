@@ -37,8 +37,9 @@ The full rules are in [`AGENTS.md`](AGENTS.md).
 - One self-contained directory per project, named after its question, with its own
   README and environment (default: `pyproject.toml` and `uv.lock`). It runs on a laptop;
   nothing requires Nix.
-- Each project downloads its own data with a script into its `data/`. `data/` and
-  `results/` are never committed.
+- Each project downloads its own data with a script into its `data/`. Where a script
+  cannot (for example a MyNHANES export), its README lists the manual steps exactly and
+  the code checks the file's checksum. `data/` and `results/` are never committed.
 - Shared inputs are read only from `reference/`. A project does not read another
   project's `data/` or `results/`.
 - One branch per milestone, merged by the student through a pull request. Branch and tag

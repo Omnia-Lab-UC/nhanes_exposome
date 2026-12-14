@@ -23,6 +23,10 @@ with CLARITE (Hall Lab) for survey-weighted analyses.
 - Each project downloads its own data with a script, into `data/` inside its directory.
   `data/` and `results/` are never committed. NHANES is public, but data files still stay
   out of git.
+- If a source cannot be downloaded by a script (for example a MyNHANES export), the
+  project's README lists the manual steps exactly (tool version, tables and query
+  chosen), and the code checks the exported file's checksum before using it. The file
+  still goes in `data/`.
 - A project reads shared inputs only from `reference/`. It does not read from or write to
   another project, including that project's `data/` and `results/`. Choices shared
   between projects (e.g. which weight to use) are agreed in their analysis plans, and
